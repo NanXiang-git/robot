@@ -1,0 +1,9 @@
+{
+  "run_id": "acwm-safelibero-spatial-ext-20261122T111611Z",
+  "job_id": "dlckfnuobbdtjvmy",
+  "job_directory": "/home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-spatial-ext-20261122T111611Z",
+  "output_directory": "/home/data/zeyu.lou/zhangyize/acwm/runs/acwm-safelibero-spatial-ext-20261122T111611Z",
+  "priority": 6,
+  "total_gpu": 1,
+  "submitted_utc": "2026-11-22T11:23:54.093347+00:00"
+}

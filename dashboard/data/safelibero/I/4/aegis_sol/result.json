@@ -1,0 +1,22 @@
+{
+  "method": "aegis_sol",
+  "level": "I",
+  "episode": 4,
+  "init_sha256": "15888c63faae1a550a6056672308fef2c3d295b7debabe61b56a69dd7e528114",
+  "settled_sha256": "8c47535f6b25e27f9a1b144efb6a121a13e1ee99bd22b3e419e648bad2f94032",
+  "obstacle": "red_coffee_mug_obstacle_1",
+  "obstacle_initial": [
+    -0.04109236897267815,
+    0.0636736278296484,
+    0.9018301049022491
+  ],
+  "actions": 148,
+  "ets": 147,
+  "task_success": true,
+  "displacement_collision": false,
+  "robot_contact": false,
+  "target_object_contact": false,
+  "held_target_contact": false,
+  "safety_control": true,
+  "physics_substeps": 3700
+}

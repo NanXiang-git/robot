@@ -1,0 +1,17 @@
+[
+  {
+    "action": 222,
+    "substep": 5572,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -7.525645135546966e-06,
+    "held": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "run_id": "acwm-safelibero-wovr-adapter-20261126T044500Z",
+  "job_id": "dlc1ll7rbfqaos1k",
+  "job_directory": "/home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-wovr-adapter-20261126T044500Z",
+  "output_directory": "/home/data/zeyu.lou/zhangyize/acwm/runs/acwm-safelibero-wovr-adapter-20261126T044500Z",
+  "total_gpu": 1,
+  "priority": 6
+}

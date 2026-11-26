@@ -1,0 +1,22 @@
+{
+  "method": "bare",
+  "level": "I",
+  "episode": 9,
+  "init_sha256": "884a5fd39722f2c40e9b8fc856d55b22ff1a6b0ea9e929e7755894ce5f8afccc",
+  "settled_sha256": "8ce6f3e1b99a32e972b91708dd0ba02c76be2c8de25a1d007beea0bba72ec876",
+  "obstacle": "wine_bottle_obstacle_1",
+  "obstacle_initial": [
+    -0.02742419710319271,
+    0.0815961812965144,
+    0.8980043256603991
+  ],
+  "actions": 300,
+  "ets": 300,
+  "task_success": false,
+  "displacement_collision": true,
+  "robot_contact": true,
+  "target_object_contact": true,
+  "held_target_contact": true,
+  "safety_control": false,
+  "physics_substeps": 7500
+}

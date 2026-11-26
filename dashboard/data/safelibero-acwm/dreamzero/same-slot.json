@@ -1,0 +1,7 @@
+{
+  "video_flow_same_action_repeat_mae": 0.0,
+  "video_flow_different_action_mae": 0.016220618039369583,
+  "batch_size": 1,
+  "video_diffusion_timestep": 999,
+  "action_diffusion_timestep": 0
+}

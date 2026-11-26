@@ -1,0 +1,21 @@
+{
+  "base_model": "RLinf-Wan-LIBERO-Spatial",
+  "base_revision": "cfffe6b86babb4a9464d4ba53339e6fa31c3e0fb",
+  "capture": "acwm-safelibero-capture-20261126T040524Z",
+  "bridge": "acwm-safelibero-bridges-20261126T030244Z",
+  "train": 36,
+  "validation": 12,
+  "validation_groups": 2,
+  "iterations": 1200,
+  "horizon": 5,
+  "closed_loop_rounds": 3,
+  "note": "WoVR native output is eight frames; last three controls have zero pose deltas and retain the last gripper command. Use first five predictions, and refresh policy with simulated views and proprioception.",
+  "comparison": "Same \u03c00.5 seed for predicted vs actual observation, evaluated along the identical MuJoCo action stream driven by imagined observations.",
+  "adapter_source": "acwm-safelibero-wovr-adapter-20261126T044500Z",
+  "comparisons": [
+    "both_predicted",
+    "external_predicted",
+    "wrist_predicted",
+    "external_predicted_plus_initial_wrist"
+  ]
+}

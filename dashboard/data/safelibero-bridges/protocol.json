@@ -1,0 +1,38 @@
+{
+  "suite": "safelibero_spatial",
+  "task": 0,
+  "levels": [
+    "I",
+    "II"
+  ],
+  "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "budget": 300,
+  "policy": "pi05_libero",
+  "code_revision": "ce5683c069983baef4e66025aef9da30d9d67ca2",
+  "trigger": "5 actions before start of the first substep-contact chunk, clamped to zero, indexed on historical bare replay",
+  "selector_seed": 0,
+  "evaluation_seed": 1,
+  "replan": 5,
+  "action_dim": 7,
+  "poses_per_snapshot": 3,
+  "shortlist": "shortest, max swept clearance (terminal tie break), then farthest endpoint",
+  "geometry": "Cartesian waypoint lattice, actual OSC_POSE physics preview, contact checks every 2ms, clearance every control step",
+  "audit": "robot and target bowl versus active obstacle; displacement threshold 0.001m L1",
+  "prior_results": [
+    "acwm-safelibero-sol-20261122T110621Z",
+    "acwm-safelibero-spatial-ext-20261122T111611Z"
+  ],
+  "orientation": "author xyzw quaternion to axis-angle, retaining sign",
+  "supersedes": "dlc9a8p3fkjsg336"
+}

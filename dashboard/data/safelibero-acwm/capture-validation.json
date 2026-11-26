@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "splits": {
+    "train": {
+      "held_frames": 893,
+      "trajectories": 36,
+      "actions": 5663,
+      "observation_pairs": 5699,
+      "history_pairs": 144,
+      "total_bytes": 1275723311,
+      "task_success": 30,
+      "contact_free_success": 7,
+      "robot_contact": 29,
+      "payload_contact": 11
+    },
+    "validation": {
+      "held_frames": 195,
+      "trajectories": 12,
+      "actions": 2411,
+      "observation_pairs": 2423,
+      "history_pairs": 48,
+      "total_bytes": 538498190,
+      "task_success": 8,
+      "contact_free_success": 4,
+      "robot_contact": 8,
+      "payload_contact": 2
+    }
+  },
+  "snapshots": 8,
+  "max_ee_replay_error_m": 0.0,
+  "max_bowl_replay_error_m": 0.0
+}

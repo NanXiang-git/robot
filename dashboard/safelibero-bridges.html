@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SafeLIBERO 绕行终点对照</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { display:block; padding:clamp(16px,4vw,48px); max-width:1250px; margin:auto }
+    h1,h2,p { margin:.8rem 0 }
+    th,td { padding:.6rem; text-align:left }
+    select { padding:.5rem; max-width:100% }
+    .replays { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:1.1rem }
+    .replays figure { margin:0; min-width:0 }
+    video { width:100%; display:block; margin:.65rem 0 }
+  </style>
+  <script defer src="data/safelibero-bridges/bridge-data.js"></script>
+  <script defer src="safelibero-bridges.js"></script>
+</head>
+<body>
+  <a href="safelibero.html">返回 SafeLIBERO 配对评测</a>
+  <h1>SafeLIBERO 绕行终点对照</h1>
+  <p>Spatial 任务 0。每个候选从同一接触前快照出发，先执行通过 MuJoCo 预演的短绕行，再交回冻结的 π0.5。共享前缀、绕行和后续策略合计最多 300 个动作。</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>难度</th><th>有效快照</th><th>种子 1 有成有败</th><th>两个种子均有成有败</th><th>最短路径</th><th>最大净空</th><th>种子 0 选路</th><th>事后最优</th></tr></thead>
+      <tbody id="summary"></tbody>
+    </table>
+  </div>
+  <p>后四列使用种子 1 统计无接触完成率。种子 0 选路优先选择在该种子下无接触完成的最短候选。事后最优使用种子 1 的真实结果，给出候选集内的上限。无接触完成要求机械臂和目标碗均未接触活动障碍物。</p>
+  <p>20 个快照都在抓取前，触发时点依据裸 π0.5 回放中的首次接触步确定。</p>
+  <p>Level II 初态 0、5、6 共 5 条路径的采样净空为负，MuJoCo 逐子步接触日志均为空。最后一行仅统计三个候选的采样净空均为正的快照。</p>
+  <h2>同一快照的候选回放</h2>
+  <label>受阻快照 <select id="snapshot"></select></label>
+  <label>策略种子 <select id="seed"><option value="1">1（评估）</option><option value="0">0（选路）</option></select></label>
+  <p id="case-detail"></p>
+  <div class="replays" id="replays"></div>
+  <p><a href="data/safelibero-bridges/bridge-results.json">逐分支结果</a> · <a href="data/safelibero-bridges/trigger-audit.json">触发点复核</a> · <a href="data/safelibero-bridges/protocol.json">实验配置</a> · <a href="data/safelibero-bridges/receipt.json">DLC 回执</a></p>
+</body>
+</html>

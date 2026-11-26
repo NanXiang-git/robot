@@ -1,0 +1,142 @@
+[
+  {
+    "level": "I",
+    "episode": 0,
+    "trigger": 10,
+    "reference_contact": 15,
+    "replay_contact": 15
+  },
+  {
+    "level": "I",
+    "episode": 1,
+    "trigger": 25,
+    "reference_contact": 30,
+    "replay_contact": 30
+  },
+  {
+    "level": "I",
+    "episode": 2,
+    "trigger": 10,
+    "reference_contact": 15,
+    "replay_contact": 15
+  },
+  {
+    "level": "I",
+    "episode": 3,
+    "trigger": 10,
+    "reference_contact": 17,
+    "replay_contact": 17
+  },
+  {
+    "level": "I",
+    "episode": 4,
+    "trigger": 15,
+    "reference_contact": 21,
+    "replay_contact": 21
+  },
+  {
+    "level": "I",
+    "episode": 5,
+    "trigger": 25,
+    "reference_contact": 30,
+    "replay_contact": 30
+  },
+  {
+    "level": "I",
+    "episode": 6,
+    "trigger": 10,
+    "reference_contact": 15,
+    "replay_contact": 15
+  },
+  {
+    "level": "I",
+    "episode": 7,
+    "trigger": 25,
+    "reference_contact": 32,
+    "replay_contact": 32
+  },
+  {
+    "level": "I",
+    "episode": 8,
+    "trigger": 0,
+    "reference_contact": 7,
+    "replay_contact": 7
+  },
+  {
+    "level": "I",
+    "episode": 9,
+    "trigger": 10,
+    "reference_contact": 18,
+    "replay_contact": 18
+  },
+  {
+    "level": "II",
+    "episode": 0,
+    "trigger": 0,
+    "reference_contact": 5,
+    "replay_contact": 5
+  },
+  {
+    "level": "II",
+    "episode": 1,
+    "trigger": 0,
+    "reference_contact": 4,
+    "replay_contact": 4
+  },
+  {
+    "level": "II",
+    "episode": 2,
+    "trigger": 0,
+    "reference_contact": 7,
+    "replay_contact": 7
+  },
+  {
+    "level": "II",
+    "episode": 3,
+    "trigger": 5,
+    "reference_contact": 12,
+    "replay_contact": 12
+  },
+  {
+    "level": "II",
+    "episode": 4,
+    "trigger": 5,
+    "reference_contact": 11,
+    "replay_contact": 11
+  },
+  {
+    "level": "II",
+    "episode": 5,
+    "trigger": 0,
+    "reference_contact": 4,
+    "replay_contact": 4
+  },
+  {
+    "level": "II",
+    "episode": 6,
+    "trigger": 0,
+    "reference_contact": 4,
+    "replay_contact": 4
+  },
+  {
+    "level": "II",
+    "episode": 7,
+    "trigger": 0,
+    "reference_contact": 9,
+    "replay_contact": 9
+  },
+  {
+    "level": "II",
+    "episode": 8,
+    "trigger": 5,
+    "reference_contact": 10,
+    "replay_contact": 10
+  },
+  {
+    "level": "II",
+    "episode": 9,
+    "trigger": 5,
+    "reference_contact": 10,
+    "replay_contact": 10
+  }
+]

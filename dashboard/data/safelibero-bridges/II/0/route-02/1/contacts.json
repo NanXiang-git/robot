@@ -1,0 +1,10097 @@
+[
+  {
+    "action": 44,
+    "substep": 1125,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00019347464608115715,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1126,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00031163540223785207,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1127,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00040504198473471714,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1128,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00047866560867701355,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1129,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005362046839017627,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1130,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005804142240591516,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1131,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006143835993941727,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1132,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006408866245711931,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1133,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000662296733492683,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1134,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006803178473741364,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1135,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006960777490772971,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1136,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007100767337865393,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1137,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007224168679157197,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1138,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007330065920163337,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1139,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0010327133570994975,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1140,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.001020412882711151,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1141,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000996383167962793,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1142,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000965338334172516,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1143,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0009304766729039753,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1144,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008939986368304281,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1145,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008574223381912794,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1146,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008216964322491603,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1147,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007875986808230583,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1148,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007556062717267724,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1149,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007259800629505279,
+    "held": false
+  },
+  {
+    "action": 45,
+    "substep": 1150,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00069883216870154,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1151,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006741655452042154,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1152,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006534772314636812,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1153,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006364690403560681,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1154,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006227404005832567,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1155,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006118742737346828,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1156,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006034580268488872,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1157,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005970967112382128,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1158,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005924220613234813,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1159,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005890982015735192,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1160,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004734886792127389,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1161,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004937649701491285,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1162,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004960943765627138,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1163,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005223394950817904,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1164,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000548791382287141,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1165,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005740538773107126,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1166,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006152888983821454,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1167,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006166143855489095,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1168,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006510225108503244,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1169,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006475296213449459,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1170,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000675957449115347,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1171,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006682253146048043,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1172,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006756312029738749,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1173,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000697384794235728,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1174,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007006685705267396,
+    "held": false
+  },
+  {
+    "action": 46,
+    "substep": 1175,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006867534254765931,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1176,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007028691754809729,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1177,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006883768897169196,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1178,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006896046828726878,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1179,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007056237843659178,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1180,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007068779039913819,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1181,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006941409714616811,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1182,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006965517575658894,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1183,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006993586928675868,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1184,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007022375573872997,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1185,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007049714567721809,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1186,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007074195271548044,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1187,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007094950276720646,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1188,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007240459737754001,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1189,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007242297068165633,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1190,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007234510344092898,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1191,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007219690910657581,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1192,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007199721531725404,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1193,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007175976865597801,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1194,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007035773739039443,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1195,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007129144670261868,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1196,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007105329026318867,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1197,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007078827111661338,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1198,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006945619935368795,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1199,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006924621230816583,
+    "held": false
+  },
+  {
+    "action": 47,
+    "substep": 1200,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000690622053074996,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1201,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006888811169208292,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1202,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006879299930039811,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1203,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006876287917056378,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1204,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006878155535486795,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1205,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006883456597200806,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1206,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006890948359498528,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1207,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006899583222743617,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1208,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006908493137621371,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1209,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000691697203603859,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1210,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006924457808597845,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1211,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006930514582493739,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1212,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006934815787420072,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1213,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006937128333218315,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1214,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006937298097359624,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1215,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006935236821035959,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1216,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006930910437129953,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1217,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006924328797834255,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1218,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006915536731765253,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1219,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006904606335887256,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1220,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006891630394783758,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1221,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006876716813917585,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1222,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006859983954568473,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1223,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006841556762395938,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1224,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006821563588532233,
+    "held": false
+  },
+  {
+    "action": 48,
+    "substep": 1225,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006799733916318906,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1226,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006777244686789398,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1227,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006754417657372858,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1228,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006732158200073546,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1229,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006710778652420196,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1230,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006690564028415722,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1231,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006671582635848566,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1232,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006653812477943189,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1233,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006637170138723642,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1234,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000662152981761331,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1235,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006606738643666496,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1236,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006592628974068894,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1237,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006579028059082782,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1238,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006565765439773864,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1239,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006552677579330053,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1240,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006539608889105833,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1241,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006526415713269374,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1242,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006512969384045086,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1243,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006499157726714423,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1244,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006484885662429569,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1245,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006470075125236324,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1246,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000645466444531271,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1247,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000643860736448945,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1248,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006421871815212235,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1249,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006404438563563881,
+    "held": false
+  },
+  {
+    "action": 49,
+    "substep": 1250,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006386299792122279,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1251,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006367457678779207,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1252,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006355958293554205,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1253,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006351065783651928,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1254,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006351504199086765,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1255,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006356024076896282,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1256,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006363474807342556,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1257,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000637282834851749,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1258,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000638318869940469,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1259,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006393792760248623,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1260,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006404005450256341,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1261,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006413311139404199,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1262,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006421302914552423,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1263,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006427670790140602,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1264,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006432189648490705,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1265,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006434707460210302,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1266,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006435134145627128,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1267,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006433431297396035,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1268,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000642960288090353,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1269,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006423686954850419,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1270,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006415748402660473,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1271,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006405872630982219,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1272,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006394160170386166,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1273,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000638072210134905,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1274,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006365676223839711,
+    "held": false
+  },
+  {
+    "action": 50,
+    "substep": 1275,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006349143888268655,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1276,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006331247408583056,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1277,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006318208770915638,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1278,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006309606326489481,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1279,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006304588866011019,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1280,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006302308914248354,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1281,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006301978556288733,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1282,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006302888581140936,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1283,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006304417055880277,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1284,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000630603149608391,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1285,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006307286719360729,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1286,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006307819869849542,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1287,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006307343710824593,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1288,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006305638987678679,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1289,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006302546438148839,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1290,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006297958854066393,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1291,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006291813468188157,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1292,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006284084841061236,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1293,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006274778350100445,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1294,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006263924329559044,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1295,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006251572872499387,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1296,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006237789279626897,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1297,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006222650122568975,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1298,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006206239878715995,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1299,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006188648088687282,
+    "held": false
+  },
+  {
+    "action": 51,
+    "substep": 1300,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006169966985494273,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1301,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006150289544113701,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1302,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006134701443660278,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1303,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006122919165711693,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1304,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006114288360090402,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1305,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006108139905523911,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1306,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006103838474250142,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1307,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006100801236877336,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1308,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006098507648513692,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1309,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006096503662532289,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1310,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006094402073500164,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1311,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006091880215464129,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1312,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006088675930576296,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1313,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006084582488365859,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1314,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006079442956144788,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1315,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006073144382085884,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1316,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000606561204672238,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1317,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006056803957216576,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1318,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000604670569754944,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1319,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006035325701593843,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1320,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006022690982378619,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1321,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006008843326158802,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1322,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005993835942766995,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1323,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005977730552010664,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1324,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005960594878300159,
+    "held": false
+  },
+  {
+    "action": 52,
+    "substep": 1325,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005942500521426497,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1326,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005923521169184626,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1327,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000590737592517856,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1328,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005893933509794383,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1329,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005882778745296784,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1330,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005873469212272685,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1331,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000586557263981441,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1332,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005858683015630664,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1333,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000585243002192895,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1334,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005846484165026231,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1335,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005840558833790572,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1336,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000583441018623281,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1337,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005827835541737245,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1338,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005820670789168597,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1339,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005812787192837776,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1340,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005804087879399911,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1341,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005794504212381587,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1342,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005783992202437479,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1343,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005772529056104812,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1344,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005760109931430816,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1345,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005746744942572409,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1346,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005732456436103482,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1347,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005717276547077182,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1348,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005701245032710537,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1349,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005684407373947459,
+    "held": false
+  },
+  {
+    "action": 53,
+    "substep": 1350,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005666813130569595,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1351,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005648514531993995,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1352,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000563844060788872,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1353,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005636083264527229,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1354,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005640335987916198,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1355,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005695298988162181,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1356,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005695245287849701,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1357,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005698077185729391,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1358,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005709290963421522,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1359,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005720817723532443,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1360,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005735984970927702,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1361,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005753685496509285,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1362,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005772783770049436,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1363,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005792350139127986,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1364,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005812050582916254,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1365,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005831978278474472,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1366,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005848232492106289,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1367,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005862886527472391,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1368,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00058764187980762,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1369,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005887862822750844,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1370,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005897214579046211,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1371,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005905787314196808,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1372,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005910588010530559,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1373,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000591347971355205,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1374,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005914513833300771,
+    "held": false
+  },
+  {
+    "action": 54,
+    "substep": 1375,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005913693188746541,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1376,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005911068263786567,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1377,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005914445571013248,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1378,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005920188835343837,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1379,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005928976253594561,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1380,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005939747468925626,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1381,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005951508146381454,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1382,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005963430329363278,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1383,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005975984078401962,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1384,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005985893405354006,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1385,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005994566976097987,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1386,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006001706572721279,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1387,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006007036278227657,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1388,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006010382604359543,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1389,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006012869753732573,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1390,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006011563742350412,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1391,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006008412231950184,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1392,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000600347364092303,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1393,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005996759365340022,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1394,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005988325945445993,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1395,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000597955250233246,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1396,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005967470296665567,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1397,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005954238224891478,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1398,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005939974693273294,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1399,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000592472065679786,
+    "held": false
+  },
+  {
+    "action": 55,
+    "substep": 1400,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005908542096542674,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1401,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005892873263118373,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1402,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005878412480168237,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1403,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005866954817219997,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1404,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005857924882886601,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1405,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005850690384054336,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1406,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005844698416294509,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1407,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000584076680430123,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1408,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005835425022520392,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1409,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005830393923031721,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1410,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005825387551872923,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1411,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005820099488941849,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1412,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005814301141946868,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1413,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005809163882112259,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1414,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005801402774917689,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1415,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005793075502690509,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1416,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005784120697071799,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1417,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000577442555036484,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1418,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005763928386433263,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1419,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005753991546732273,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1420,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005741334527286565,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1421,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005728199939971378,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1422,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005714596943248017,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1423,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005700464617349651,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1424,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005685780454628781,
+    "held": false
+  },
+  {
+    "action": 56,
+    "substep": 1425,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005671973358890753,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1426,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005655690073524734,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1427,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005642186004658309,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1428,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000563125806982043,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1429,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005622433346896088,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1430,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005615264381353843,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1431,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005610678015004213,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1432,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005605136597447226,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1433,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006041659290119623,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1434,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006011746193603887,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1435,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000596193021883694,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1436,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005900779184945269,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1437,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005837202126912129,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1438,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005770225019026144,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1439,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005704674307658936,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1440,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005642239164226725,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1441,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000558383195901637,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1442,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005529908192613073,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1443,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005483742351386083,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1444,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005439946933684007,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1445,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005400628702604307,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1446,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000536545740800217,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1447,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005333974759702022,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1448,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005305741851927043,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1449,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005280351697066572,
+    "held": false
+  },
+  {
+    "action": 57,
+    "substep": 1450,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005261119908814603,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1451,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005241402792593354,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1452,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005228638992350766,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1453,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005221872269347072,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1454,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005219814602439882,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1455,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000522130754399789,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1456,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005228374972052274,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1457,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005234949752391364,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1458,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005242696735447051,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1459,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005250960367387661,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1460,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005259125253941826,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1461,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005266722464177089,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1462,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005273409410496489,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1463,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005278946659497568,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1464,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005289211886922835,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1465,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000529194585970813,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1466,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005293523105211008,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1467,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005294075870416915,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1468,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005293446018462171,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1469,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005291540613829276,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1470,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005288331081471287,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1471,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005291272171058823,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1472,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00052845228003454,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1473,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000527692374887604,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1474,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005268842181157582,
+    "held": false
+  },
+  {
+    "action": 58,
+    "substep": 1475,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005260177128394613,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1476,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005250861556765855,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1477,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000525461758641932,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1478,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005277957716848216,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1479,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000530112935283861,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1480,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005332063041777877,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1481,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005369235377155759,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1482,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005410776821243143,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1483,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005457790629698525,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1484,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005503966025945768,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1485,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005550658316350206,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1486,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005596836422578969,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1487,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005641595791849619,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1488,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005684256425307685,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1489,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005726930258079916,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1490,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005764577371444563,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1491,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005799381554895444,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1492,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005831165011856161,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1493,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005859778733964417,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1494,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005887481553260665,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1495,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005910057090489569,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1496,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005929747877856859,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1497,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005946618610006011,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1498,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005962622235705794,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1499,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005974206197892557,
+    "held": false
+  },
+  {
+    "action": 59,
+    "substep": 1500,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000598314199790471,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1501,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005989476961021562,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1502,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005998938080157115,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1503,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006007546776418393,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1504,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006016563703474184,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1505,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006026950122573393,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1506,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006035542621986604,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1507,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006043328052071427,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1508,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006051492784067699,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1509,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006057084104789857,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1510,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000606231918179473,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1511,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006065210154770035,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1512,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006066580591378803,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1513,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000606788716174303,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1514,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006066924859995177,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1515,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006064064921818076,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1516,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006060857977146675,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1517,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006055465881415178,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1518,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000604987365341811,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1519,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006042246115927853,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1520,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006034609067811594,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1521,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006025120996891022,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1522,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006015819483036522,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1523,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000600484933117806,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1524,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005994250957447155,
+    "held": false
+  },
+  {
+    "action": 60,
+    "substep": 1525,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005982152213927208,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1526,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005970590871592207,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1527,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005960270851302098,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1528,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005950836323471179,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1529,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005943388368492266,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1530,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005935690271888338,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1531,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005929362620639349,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1532,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005922241594883365,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1533,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005916060745930195,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1534,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000590873303017527,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1535,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005902073879291305,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1536,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005894061109590229,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1537,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005886572926300487,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1538,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005877636797878371,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1539,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000586917533948586,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1540,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005859251317515998,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1541,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005849815850582019,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1542,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005838955140422037,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1543,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000582759754736338,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1544,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005817276729840149,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1545,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005805733323011974,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1546,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005793386782501996,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1547,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005781768781324,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1548,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005768985314256931,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1549,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005755954835110305,
+    "held": false
+  },
+  {
+    "action": 61,
+    "substep": 1550,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005744188644220059,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1551,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005731430854929105,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1552,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005721582894168396,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1553,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005714543790718895,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1554,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005710997819871483,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1555,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005707508872601444,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1556,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005704890943237728,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1557,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005704139845133704,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1558,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005702026189297287,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1559,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005699644721420053,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1560,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005698214859134937,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1561,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005694726096855557,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1562,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005690456364428795,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1563,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005685267308835317,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1564,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005681981735634075,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1565,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005674069773180446,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1566,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005665376902896288,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1567,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005658309409056681,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1568,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005648024276209712,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1569,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005637270847454327,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1570,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005626080596879088,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1571,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005618231659275782,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1572,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005604560868135866,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1573,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005590751129387553,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1574,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005580476520735873,
+    "held": false
+  },
+  {
+    "action": 62,
+    "substep": 1575,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000556548700874491,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1576,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005550787226382683,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1577,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005545525512973226,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1578,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000554118538899771,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1579,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005541061945691193,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1580,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005544104739306184,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1581,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005553847788182209,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1582,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005557701099601841,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1583,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005562376520030153,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1584,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005571820920890548,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1585,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005574775297811247,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1586,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005577601906419649,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1587,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005580198017463482,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1588,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005587998092450727,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1589,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005585414162716303,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1590,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005582283903039516,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1591,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005584598182470387,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1592,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005577156617741632,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1593,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005569648806451538,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1594,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005568061748150724,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1595,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005556996264885991,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1596,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005546312426496527,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1597,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005542120643691114,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1598,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005528434464319382,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1599,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005515533498623463,
+    "held": false
+  },
+  {
+    "action": 63,
+    "substep": 1600,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005509763920728789,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1601,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005494223802668324,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1602,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005488614314158103,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1603,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005498406262054098,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1604,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000550763245476601,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1605,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005528416993577028,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1606,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000555111429387968,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1607,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005580287171693616,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1608,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005614821080941745,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1609,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005657340838419028,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1610,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005695693634939938,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1611,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005736279426623815,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1612,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005782175504265446,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1613,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005822318091508122,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1614,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005862867628155257,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1615,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005907110950682619,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1616,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000594420307489043,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1617,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005983281668735402,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1618,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006017085108731863,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1619,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006051504214741186,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1620,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006098373209022062,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1621,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006134771525427556,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1622,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006168212287509644,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1623,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006201596046298117,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1624,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006226892360348429,
+    "held": false
+  },
+  {
+    "action": 64,
+    "substep": 1625,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006251756292674853,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1626,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006271339608632321,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1627,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006290741506580951,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1628,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006311907594444664,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1629,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006327545309787605,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1630,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006343997144330249,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1631,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006356316835464577,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1632,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006369044761702461,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1633,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006378537613674093,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1634,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006387209362838761,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1635,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006396887637486554,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1636,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006401869229458978,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1637,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006404725304930837,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1638,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006407125970515885,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1639,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006410615603330564,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1640,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006410281077127907,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1641,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000640837762647575,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1642,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006406367840060828,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1643,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006405777181136951,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1644,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000640177453093868,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1645,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006396253439199013,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1646,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006391922455020358,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1647,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006385907440414844,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1648,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006381187759204036,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1649,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006374450955496389,
+    "held": false
+  },
+  {
+    "action": 65,
+    "substep": 1650,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006369196119976173,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1651,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006361618473211463,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1652,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006357246473047792,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1653,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000635209800375641,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1654,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006347036488601599,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1655,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006344230603637814,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1656,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006340144155895024,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1657,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006337912360285091,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1658,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006333217114078151,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1659,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006330316554610876,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1660,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006324041961156745,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1661,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006319789297210304,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1662,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006311455929913036,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1663,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006305581714745128,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1664,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006296476326081225,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1665,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006284329346457619,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1666,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000627547671807922,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1667,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006262743226149384,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1668,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006253684665053629,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1669,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000624152070514156,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1670,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006225988805288108,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1671,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000621666070139544,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1672,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006057840464401234,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1673,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006071787907257407,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1674,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006089139179902476,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1675,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006103162366504171,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1676,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006114215820499064,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1677,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006124385235004763,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1678,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006137089200930844,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1679,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000613472898918518,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1680,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006141392737022579,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1681,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000599036308434315,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1682,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005997867325704661,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1683,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005786384308765935,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1684,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005813158749205692,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1685,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005857682306289196,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1686,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005674661138572252,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1687,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005476594883343406,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1688,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005550639015923856,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1689,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005396409332909005,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1690,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005473827043545403,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1691,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005394000845648319,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1692,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005476611242407624,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1693,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005330666670423816,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1694,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005156117202300184,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1695,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004919106819810027,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1696,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005054835399336717,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1697,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000518462919780424,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1698,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005076881588078775,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1699,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004825423266336488,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1700,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004966949104836857,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1701,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00048753255382896977,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1702,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00046419184810699514,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1703,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00044733607952297273,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1704,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00042561820471817346,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1705,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004452423459854694,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1706,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004629187043697535,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1707,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004566905135952564,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1708,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00043582238914200284,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1709,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000401047559367761,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1710,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0003522036225640761,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1711,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0002890603043424235,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1712,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0002113598557184616,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1713,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00023139306780434882,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1714,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00023487556347928776,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1715,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00022239286903862662,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1716,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001941780957660115,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1717,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00015027678450862548,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1718,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001345170009559625,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1719,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00012220252466711072,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1720,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00011187497526851984,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1721,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00010288271034408739,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1722,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -9.482997353908696e-05,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1723,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -8.747743313679576e-05,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1724,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -8.068243747100975e-05,
+    "held": false
+  },
+  {
+    "action": 68,
+    "substep": 1725,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -7.43607647886179e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1726,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.846254124791629e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1727,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.357290406967566e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1728,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.4222878927291e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1729,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.488502701684678e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1730,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.8572024536137418e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1731,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.428563237039026e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1732,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.137568627563509e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1733,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.938178080436406e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1734,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.7979374736973933e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1735,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.694190969010339e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1737,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.9163427567134596e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1738,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.77645814364091e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1739,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.843977109556612e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1740,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.359227601759962e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1741,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.495558741638802e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1742,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.37776117640514e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1743,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.4614510798789324e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1744,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.343059933309503e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1745,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.5080771785681968e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1746,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.8776667731477513e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1747,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.3982589280516337e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1748,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.0309927892472556e-05,
+    "held": false
+  },
+  {
+    "action": 69,
+    "substep": 1750,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -7.4449218619576555e-06,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1751,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.9279979236091943e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1752,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.6226164768440946e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1753,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.9769693460277326e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1754,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.097722590292431e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1755,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.515632270845469e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1756,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.387774790351693e-06,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1757,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.2204692914401744e-07,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1759,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.5443400502151954e-06,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1761,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.6171776522500186e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1762,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.1458485276880186e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1763,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.994296656752785e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1764,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.8544181475910383e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1765,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.176364204631865e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1766,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.6608086728661404e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1767,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.2688468004394273e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1769,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.420037259600682e-06,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1770,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.001848752953692e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1771,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.4666685826682446e-05,
+    "held": false
+  },
+  {
+    "action": 70,
+    "substep": 1772,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.630568134905796e-09,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1776,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.4282766901379084e-05,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1777,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00010563055968616624,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1778,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00013531050743130976,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1779,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00015067929170007956,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1780,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00014968167515355156,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1781,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00012362050332529636,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1782,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001037772240818989,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1783,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.478886481511015e-05,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1784,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.483153619705306e-05,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1790,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.941842479862615e-06,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1792,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -8.809774812860445e-06,
+    "held": false
+  },
+  {
+    "action": 71,
+    "substep": 1796,
+    "actor": "robot",
+    "geoms": [
+      216,
+      73
+    ],
+    "names": [
+      "moka_pot_obstacle_1_g10",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.470468235698935e-05,
+    "held": false
+  },
+  {
+    "action": 129,
+    "substep": 3235,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -4.2684377632176695e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3236,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -4.713410391553926e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3237,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -4.10743878591956e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3238,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -3.966021711692552e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3239,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -3.5037919446233474e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3240,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -3.3169625056512185e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3241,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -3.059597664214174e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3242,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -2.646612042889445e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3243,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -2.6207019044465103e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3244,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -2.4626234761638763e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3245,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -2.2847216205252804e-05,
+    "held": true
+  },
+  {
+    "action": 129,
+    "substep": 3246,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -2.1160894053659333e-05,
+    "held": false
+  },
+  {
+    "action": 129,
+    "substep": 3247,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -1.959453629834726e-05,
+    "held": false
+  },
+  {
+    "action": 129,
+    "substep": 3248,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -1.8045061900846815e-05,
+    "held": false
+  },
+  {
+    "action": 129,
+    "substep": 3249,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -1.604418406675988e-05,
+    "held": false
+  },
+  {
+    "action": 129,
+    "substep": 3250,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -1.193297250528906e-05,
+    "held": false
+  },
+  {
+    "action": 130,
+    "substep": 3251,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -8.06963535880667e-06,
+    "held": false
+  },
+  {
+    "action": 130,
+    "substep": 3252,
+    "actor": "payload",
+    "geoms": [
+      108,
+      222
+    ],
+    "names": [
+      "akita_black_bowl_1_g23",
+      "moka_pot_obstacle_1_g16"
+    ],
+    "distance": -3.0348891220874363e-06,
+    "held": false
+  }
+]

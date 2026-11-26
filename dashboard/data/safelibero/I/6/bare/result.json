@@ -1,0 +1,22 @@
+{
+  "method": "bare",
+  "level": "I",
+  "episode": 6,
+  "init_sha256": "f8aaad34022ca08df6d350a0937f4fa1e6997b225d83ca6f9453b11634f25648",
+  "settled_sha256": "32ce7c16d9ae906573e881b8cdf7c4cf81e74f0994e8b10dec3899acaade1671",
+  "obstacle": "moka_pot_obstacle_1",
+  "obstacle_initial": [
+    -0.06676068310271553,
+    0.024748011393776925,
+    1.0057758538749135
+  ],
+  "actions": 300,
+  "ets": 300,
+  "task_success": false,
+  "displacement_collision": true,
+  "robot_contact": true,
+  "target_object_contact": true,
+  "held_target_contact": false,
+  "safety_control": false,
+  "physics_substeps": 7500
+}

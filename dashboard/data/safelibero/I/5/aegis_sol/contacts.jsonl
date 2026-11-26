@@ -1,0 +1,2 @@
+{"action": 30, "substep": 755, "actor": "robot", "geoms": [270, 73], "names": [["yellow_book_obstacle_1_g1", ["yellow_book_obstacle_1_main"]], ["gripper0_hand_collision", ["gripper0_right_gripper"]]], "distance": -2.006604000684817e-05, "bilateral_fingerpad_contact": false}
+{"action": 31, "substep": 781, "actor": "robot", "geoms": [270, 73], "names": [["yellow_book_obstacle_1_g1", ["yellow_book_obstacle_1_main"]], ["gripper0_hand_collision", ["gripper0_right_gripper"]]], "distance": -4.784651277353317e-05, "bilateral_fingerpad_contact": false}

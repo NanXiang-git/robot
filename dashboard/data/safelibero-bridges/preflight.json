@@ -1,0 +1,71 @@
+{
+  "scope": "loopback parser only; not a cloud job",
+  "live_cloud_requests": 0,
+  "cli_sha256": "e74e9d5969206ce753618d88beb30cf508b5d1dee26b4061cac363c32a6b9ed5",
+  "job_sha256": "0a5dc74c85b42156554076be9dfe6f8568c9d2a7fbbfc3c1bce93bea9ae4bb5f",
+  "cli_exit_code": 0,
+  "stdout": "[OK] Using config file from [/tmp/tmp210aqmar/dummy.config]\n{\n   \"CodeSource\": {\n      \"Branch\": \"\",\n      \"CodeSourceId\": \"\",\n      \"Commit\": \"\"\n   },\n   \"DataSources\": [\n      {\n         \"DataSourceId\": \"d-vcxo8rvf7qxxgsofvz\",\n         \"MountPath\": \"/home/data\",\n         \"DataSourceVersion\": \"v1\",\n         \"Options\": \"\"\n      }\n   ],\n   \"DisplayName\": \"acwm-safelibero-bridges-20261126T030244Z\",\n   \"JobMaxRunningTimeMinutes\": 365,\n   \"JobSpecs\": [\n      {\n         \"EcsSpec\": \"\",\n         \"Image\": \"action-intelligence-wlcb-registry-vpc.cn-wulanchabu.cr.aliyuncs.com/lingjun-a100/jiayi.dai:render-base\",\n         \"PodCount\": 1,\n         \"ResourceConfig\": {\n            \"CPU\": \"16\",\n            \"GPU\": \"1\",\n            \"GPUType\": \"\",\n            \"Memory\": \"64Gi\",\n            \"SharedMemory\": \"16Gi\"\n         },\n         \"Type\": \"Worker\"\n      },\n      {\n         \"EcsSpec\": \"\",\n         \"Image\": \"action-intelligence-wlcb-registry-vpc.cn-wulanchabu.cr.aliyuncs.com/lingjun-a100/jiayi.dai:render-base\",\n         \"PodCount\": 1,\n         \"ResourceConfig\": {\n            \"CPU\": \"4\",\n            \"GPU\": \"0\",\n            \"GPUType\": \"\",\n            \"Memory\": \"8Gi\",\n            \"SharedMemory\": \"1Gi\"\n         },\n         \"Type\": \"Master\"\n      }\n   ],\n   \"JobType\": \"PyTorchJob\",\n   \"Priority\": 6,\n   \"ResourceId\": \"quotaeznj7u1njqe\",\n   \"Settings\": {\n      \"Caller\": \"\",\n      \"PipelineId\": \"\",\n      \"OversoldType\": \"ForbiddenQuotaOverSold\",\n      \"DisableEcsStockCheck\": false\n   },\n   \"SuccessPolicy\": \"\",\n   \"ThirdpartyLibDir\": \"\",\n   \"UserCommand\": \"bash /home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-bridges-20261126T030244Z/launch.sh\",\n   \"WorkspaceId\": \"291495\"\n}\n+----------------------+------------------+\n|        JobId         |    RequestId     |\n+----------------------+------------------+\n| loopback-parser-only | dummy-local-only |\n+----------------------+------------------+\n",
+  "stderr": "",
+  "captured": [
+    {
+      "CodeSource": {
+        "Branch": "",
+        "CodeSourceId": "",
+        "Commit": ""
+      },
+      "DataSources": [
+        {
+          "DataSourceId": "d-vcxo8rvf7qxxgsofvz",
+          "DataSourceVersion": "v1",
+          "MountPath": "/home/data",
+          "Options": ""
+        }
+      ],
+      "DisplayName": "acwm-safelibero-bridges-20261126T030244Z",
+      "Envs": {},
+      "JobMaxRunningTimeMinutes": 365,
+      "JobSpecs": [
+        {
+          "EcsSpec": "",
+          "Image": "action-intelligence-wlcb-registry-vpc.cn-wulanchabu.cr.aliyuncs.com/lingjun-a100/jiayi.dai:render-base",
+          "PodCount": 1,
+          "ResourceConfig": {
+            "CPU": "16",
+            "GPU": "1",
+            "GPUType": "",
+            "Memory": "64Gi",
+            "SharedMemory": "16Gi"
+          },
+          "Type": "Worker"
+        },
+        {
+          "EcsSpec": "",
+          "Image": "action-intelligence-wlcb-registry-vpc.cn-wulanchabu.cr.aliyuncs.com/lingjun-a100/jiayi.dai:render-base",
+          "PodCount": 1,
+          "ResourceConfig": {
+            "CPU": "4",
+            "GPU": "0",
+            "GPUType": "",
+            "Memory": "8Gi",
+            "SharedMemory": "1Gi"
+          },
+          "Type": "Master"
+        }
+      ],
+      "JobType": "PyTorchJob",
+      "Priority": 6,
+      "ResourceId": "quotaeznj7u1njqe",
+      "Settings": {
+        "Caller": "",
+        "DisableEcsStockCheck": false,
+        "OversoldType": "ForbiddenQuotaOverSold",
+        "PipelineId": ""
+      },
+      "SuccessPolicy": "",
+      "ThirdpartyLibDir": "",
+      "ThirdpartyLibs": [],
+      "UserCommand": "bash /home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-bridges-20261126T030244Z/launch.sh",
+      "WorkspaceId": "291495"
+    }
+  ]
+}

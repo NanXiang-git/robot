@@ -1,0 +1,22 @@
+{
+  "method": "bare",
+  "level": "II",
+  "episode": 1,
+  "init_sha256": "80c16f70c16eed9c7f9e380dce2604bbdcefc6b3371881059c12ecc30c43ac44",
+  "settled_sha256": "bc0f67d55cec267d48fca4ace7e7a6154ee0a365d854320aa586a2a9ffc0cee3",
+  "obstacle": "milk_obstacle_1",
+  "obstacle_initial": [
+    -0.07783620981300729,
+    0.029999821980335944,
+    1.178531044319535
+  ],
+  "actions": 300,
+  "ets": 300,
+  "task_success": false,
+  "displacement_collision": true,
+  "robot_contact": true,
+  "target_object_contact": false,
+  "held_target_contact": false,
+  "safety_control": false,
+  "physics_substeps": 7500
+}

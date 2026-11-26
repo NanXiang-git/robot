@@ -1,0 +1,22 @@
+{
+  "method": "bare",
+  "level": "I",
+  "episode": 5,
+  "init_sha256": "96fa3f2ae500de50a242ebcf91d2c4764b026e3915d624e56b2026634544a383",
+  "settled_sha256": "ad7867fafec801ada5052d83589ee71f69026fcccbd49e6d7a5ee6aa1b6eb894",
+  "obstacle": "yellow_book_obstacle_1",
+  "obstacle_initial": [
+    -0.04757613716774424,
+    0.07479807759904677,
+    0.8978009548332531
+  ],
+  "actions": 72,
+  "ets": 71,
+  "task_success": true,
+  "displacement_collision": true,
+  "robot_contact": true,
+  "target_object_contact": false,
+  "held_target_contact": false,
+  "safety_control": false,
+  "physics_substeps": 1800
+}

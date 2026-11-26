@@ -1,0 +1,22 @@
+{
+  "method": "bare",
+  "level": "II",
+  "episode": 3,
+  "init_sha256": "6fb6ed3937c713d032b896eab18f810037357da081b4b831c2d6cf464b50db1f",
+  "settled_sha256": "d0ab251de03295baa818738c7b7eac694306386c9a4d2143e07dc47c7e6bba86",
+  "obstacle": "red_coffee_mug_obstacle_1",
+  "obstacle_initial": [
+    -0.07233480256907131,
+    0.029431780634485365,
+    1.0409548680428993
+  ],
+  "actions": 300,
+  "ets": 300,
+  "task_success": false,
+  "displacement_collision": true,
+  "robot_contact": true,
+  "target_object_contact": false,
+  "held_target_contact": false,
+  "safety_control": false,
+  "physics_substeps": 7500
+}

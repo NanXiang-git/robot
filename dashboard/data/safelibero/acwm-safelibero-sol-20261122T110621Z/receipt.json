@@ -1,0 +1,9 @@
+{
+  "run_id": "acwm-safelibero-sol-20261122T110621Z",
+  "job_id": "dlcd7ssgbsau89vt",
+  "job_directory": "/home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-sol-20261122T110621Z",
+  "output_directory": "/home/data/zeyu.lou/zhangyize/acwm/runs/acwm-safelibero-sol-20261122T110621Z",
+  "priority": 6,
+  "total_gpu": 1,
+  "submitted_utc": "2026-11-22T11:06:23.972617+00:00"
+}

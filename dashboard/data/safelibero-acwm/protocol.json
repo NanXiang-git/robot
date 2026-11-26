@@ -1,0 +1,45 @@
+{
+  "weights": "cfffe6b86babb4a9464d4ba53339e6fa31c3e0fb",
+  "wovr": "106a58cbe9f586777a621c2f77ea8576d0c2090a",
+  "diffsynth": "2a2e05fa1f724828b243f272540989b19a6e54f8",
+  "source": "acwm-safelibero-capture-20261126T040524Z",
+  "data": "first alphabetical route seed 1 for each Level I and II official state 3",
+  "history": 5,
+  "chunk": 8,
+  "rollout_chunks": 3,
+  "inference_steps": 5,
+  "guide_scale": 1,
+  "seed": 0,
+  "weights_manifest": [
+    {
+      "rfilename": "Wan2.2_VAE.pth",
+      "blobId": "2264ad59a1f3be73cf56ff0dcf7d0a8e06efe8ed",
+      "size": 2818839170,
+      "lfs": {
+        "sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36",
+        "size": 2818839170,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00001.safetensors",
+      "blobId": "2bbf7df4523787b49cbdd5d1574de750407c6a9d",
+      "size": 10050753584,
+      "lfs": {
+        "sha256": "c6cadb8c33d4ee5f6e8102c21240d4d453b9a6fd5ac0b5f2e85ddecc90e78155",
+        "size": 10050753584,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "resnet_rm.pth",
+      "blobId": "6540e942dcc623480f87b0a80e31ddf445a2b3e3",
+      "size": 44784610,
+      "lfs": {
+        "sha256": "053d4ae45b70b479a0cd8c943f73e7d84eebdfaefdd0212632d8c9e200093d97",
+        "size": 44784610,
+        "pointerSize": 133
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SafeLIBERO 世界模型验收</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/safelibero-acwm/adapter-data.js"></script>
+  <script defer src="safelibero-adapter.js"></script>
+  <style>
+    body { display:block; max-width:1100px; margin:auto; padding:clamp(16px,4vw,48px) }
+    h1,h2,p,video { margin:.8rem 0 }
+    th,td { padding:.6rem; text-align:left }
+    video { width:min(100%,690px); display:block }
+  </style>
+</head>
+<body>
+  <a href="safelibero-bridges.html">返回绕行终点对照</a>
+  <h1>SafeLIBERO 世界模型验收</h1>
+  <h2>双视角轨迹</h2>
+  <p>从 Spatial 任务 0 的 8 个受阻快照重放 48 条分支。每个样本使用 20 Hz 时间轴，保存外部相机、腕部相机、末端与夹爪状态、实际七维动作和接触标签。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>划分</th><th>快照</th><th>轨迹</th><th>动作</th><th>双视角观测对</th></tr></thead>
+    <tbody><tr><td>训练</td><td>6</td><td>36</td><td>5,663</td><td>5,699</td></tr>
+      <tr><td>验证</td><td>2</td><td>12</td><td>2,411</td><td>2,423</td></tr></tbody>
+  </table></div>
+  <p>Level I 初态 0 的回放，左侧为外部相机，右侧为腕部相机。</p>
+  <video controls playsinline preload="metadata" src="data/safelibero-acwm/dual-view-replay.mp4"></video>
+  <p><a href="data/safelibero-acwm/manifest.json">轨迹清单</a> · <a href="data/safelibero-acwm/capture-validation.json">重放校验</a> · <a href="data/safelibero-acwm/capture-receipt.json">DLC 回执</a></p>
+  <h2>WoVR 公开权重验收</h2>
+  <p>Level I 和 II 各选一条留出的轨迹。模型从 5 帧真实历史开始，按照实际动作连续预测 3 段，每段 8 帧，后两段使用模型生成的历史。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>难度</th><th>变化区域 MAE，首段</th><th>静止命令 MAE，首段</th><th>变化区域 MAE，第 3 段</th></tr></thead>
+    <tbody><tr><td>Level I</td><td>12.59</td><td>42.36</td><td>29.06</td></tr>
+      <tr><td>Level II</td><td>11.72</td><td>41.89</td><td>21.97</td></tr></tbody>
+  </table></div>
+  <p>误差采用 0–255 RGB 均值绝对误差。变化区域由真实未来帧相对于该段真实起始帧确定。静止命令结果以同一条实际执行轨迹为参考。A100 上热运行每段 0.36–0.38 秒，推理峰值已分配显存 11.93 GiB。</p>
+  <p>每段视频左侧为 MuJoCo，右侧为 WoVR。24 帧对应 1.2 秒仿真时间，回放为 3 秒。</p>
+  <h3>Level I</h3>
+  <video controls playsinline preload="metadata" src="data/safelibero-acwm/level-I.mp4"></video>
+  <h3>Level II</h3>
+  <video controls playsinline preload="metadata" src="data/safelibero-acwm/level-II.mp4"></video>
+  <p>发布的 WoVR 基座输出外部相机图像。下一节检验预测腕部图像和本体状态接入策略后的表现。</p>
+  <p><a href="data/safelibero-acwm/wovr-probe.json">逐段误差与耗时</a> · <a href="data/safelibero-acwm/protocol.json">版本与配置</a> · <a href="data/safelibero-acwm/wovr-receipt.json">DLC 回执</a></p>
+  <h2>RLinf DreamZero 双视角动作验证</h2>
+  <p>使用 SafeLIBERO Spatial 任务 0 的 Level I 初态 0，在相同受阻快照、图像历史、本体状态和初始视频噪声下，传入 route-00 与 route-02 各自真实执行的前 16 个动作。服务器 CPU 使用公开权重去噪 4 步，每步固定动作 token，只更新视频潜变量。输入包含 5 帧真实观测，最早帧补齐至 9 帧。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>视角</th><th>同动作重复 MAE</th><th>换动作 MAE</th><th>各自真值 MAE（00 / 02）</th><th>交换真值 MAE（00 / 02）</th></tr></thead>
+    <tbody>
+      <tr><td>外部</td><td>2.07</td><td>2.84</td><td>10.44 / 10.08</td><td>10.15 / 10.35</td></tr>
+      <tr><td>腕部</td><td>3.24</td><td>4.94</td><td>33.67 / 39.07</td><td>38.90 / 33.92</td></tr>
+    </tbody>
+  </table></div>
+  <p>误差为 0–255 RGB 均值绝对误差。单样本独立复核中，首步视频去噪输出的潜变量 MAE 在同动作重复时为 0，换动作后为 0.0162。两条完整预测未稳定地更接近各自执行的轨迹，腕部画面的视点变化偏小。</p>
+  <p>左列为 route-00，右列为 route-02。上行是 MuJoCo，下行是 DreamZero。每格左半为外部相机，右半为腕部相机。视频展示 8 帧，共 0.8 秒。</p>
+  <video controls playsinline preload="metadata" poster="data/safelibero-acwm/dreamzero/frame-08.png" src="data/safelibero-acwm/dreamzero/comparison.mp4"></video>
+  <p><a href="data/safelibero-acwm/dreamzero/result.json">误差和输入动作</a> · <a href="data/safelibero-acwm/dreamzero/same-slot.json">单样本复核</a></p>
+  <h2>腕部与本体适配，π0.5 闭环核验</h2>
+  <p>在 36 条分支上训练，共 768 个留出窗口用于检查 5 步预测。与保持初始观测相比，腕部图像变化区域 MAE 从 69.77 降至 42.16，末端位置误差从 32.1 mm 降至 12.2 mm。</p>
+  <p>在 2 个留出快照的 12 条分支上，从真实绕行终点出发连续想象 3 轮。每轮执行 5 个由预测观测生成的动作，随后在同一 MuJoCo 状态用相同策略种子核对动作。当前 π0.5 LIBERO 配置排除了本体状态数值，只换本体状态的 36 次配对推理输出完全一致。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>想象步数</th><th>末端误差（mm）</th><th>腕图 RGB MAE</th><th>双视角预测的平移动作 MAE</th><th>仅外部预测</th><th>仅腕部预测</th><th>外部预测、冻结腕图</th><th>夹爪符号一致</th></tr></thead>
+    <tbody id="adapter-rounds"></tbody>
+  </table></div>
+  <p>动作误差使用归一化动作数值。WoVR 每次生成 8 帧，最后 3 个动作填零位姿增量并保持第 5 步夹爪命令。下一轮使用前 5 帧生成的观测。</p>
+  <p>两次独立 GPU 作业之间有少数动作出现差异。表内各视角条件均在同一次作业内配对，并使用同一条 MuJoCo 动作序列和同一个策略种子。</p>
+  <label>选择复放分支 <select id="adapter-case"></select></label>
+  <p>左列为 MuJoCo 观测，右列为预测。上行是外部相机，下行是腕部相机。视频依次展示第 5、10、15 步。</p>
+  <video id="adapter-video" controls playsinline preload="metadata"></video>
+  <p><a href="data/safelibero-acwm/adapter-validation.json">适配器验证</a> · <a href="data/safelibero-acwm/adapter-closed-loop.json">本体替换对照</a> · <a href="data/safelibero-acwm/adapter-views.json">视角替换对照</a> · <a href="data/safelibero-acwm/adapter-protocol.json">配置</a> · <a href="data/safelibero-acwm/adapter-receipt.json">训练回执</a> · <a href="data/safelibero-acwm/adapter-views-receipt.json">视角评测回执</a></p>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "run_id": "acwm-safelibero-capture-20261126T040524Z",
+  "job_id": "dlc111p5vv5prbjn",
+  "job_directory": "/home/data/zeyu.lou/zhangyize/acwm/jobs/acwm-safelibero-capture-20261126T040524Z",
+  "output_directory": "/home/data/zeyu.lou/zhangyize/acwm/runs/acwm-safelibero-capture-20261126T040524Z",
+  "total_gpu": 1,
+  "priority": 6
+}

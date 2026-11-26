@@ -1,0 +1,15 @@
+{
+  "seed": 1,
+  "action_count": 193,
+  "bridge_steps": 28,
+  "start_qpos_sha256": "56f95160a57ff6fbe44560a4fa2e4f7e7f755f3cd2224a64c326f2ec79fe7c5a",
+  "start_state_error": 0.0,
+  "endpoint_qpos_error": 0.0,
+  "task_success": true,
+  "robot_contact": true,
+  "payload_contact": false,
+  "held_payload_contact": false,
+  "displacement_collision": true,
+  "contact_free_success": false,
+  "physics_substeps": 4825
+}

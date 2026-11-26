@@ -1,0 +1,122 @@
+[
+  {
+    "action": 65,
+    "substep": 1636,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -6.722320023879004e-06,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1671,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.00046209789044212446,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1672,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.0007128832379734287,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1673,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.0008055752972980908,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1674,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.0008076049672034627,
+    "held": false
+  },
+  {
+    "action": 66,
+    "substep": 1675,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.0005734392561552283,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1676,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -0.00042039943672104015,
+    "held": false
+  },
+  {
+    "action": 67,
+    "substep": 1677,
+    "actor": "robot",
+    "geoms": [
+      264,
+      62
+    ],
+    "names": [
+      "red_coffee_mug_obstacle_1_g7",
+      "robot0_link6_collision"
+    ],
+    "distance": -7.976235560149423e-05,
+    "held": false
+  }
+]

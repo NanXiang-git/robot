@@ -1,0 +1,902 @@
+[
+  {
+    "action": 20,
+    "substep": 503,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -7.042349543415286e-05,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 504,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0003696634832277591,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 504,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001512712377500191,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 505,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005904331039455583,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 505,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0003718489555729206,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 506,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000742432486932143,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 506,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005235658589725872,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 507,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008349609830640133,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 507,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006157464154482818,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 508,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008767436570315813,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 508,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006571352922365094,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 509,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008757719813304978,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 509,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006557393781270462,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 510,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0008392572948876243,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 510,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006187822375006892,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 511,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0007736420621491923,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 511,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005527161196176507,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 512,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0006846314003314675,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 512,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0004632540504049269,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 513,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0005772250454260798,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 513,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0003554022195433414,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 514,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00045574407941733887,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 514,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00023348701558139595,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 515,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0003238504177749926,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 515,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00010117472686168255,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 516,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00018452669745961883,
+    "held": false
+  },
+  {
+    "action": 20,
+    "substep": 517,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -4.0148754514391106e-05,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 537,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001427642833621001,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 538,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00023824872649943774,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 538,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.4606946745288425e-05,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 539,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0002834535469654374,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 539,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.984610224286629e-05,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 540,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0002869230908446494,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 540,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.330638159064544e-05,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 541,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00025602725071227113,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 541,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.237390698892606e-05,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 542,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001970809069027173,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 543,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.000115443436271711,
+    "held": false
+  },
+  {
+    "action": 21,
+    "substep": 544,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.5617067913201978e-05,
+    "held": false
+  },
+  {
+    "action": 22,
+    "substep": 562,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.2205364347979236e-05,
+    "held": false
+  },
+  {
+    "action": 22,
+    "substep": 563,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00011323712952597232,
+    "held": false
+  },
+  {
+    "action": 22,
+    "substep": 564,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.0001289791710455934,
+    "held": false
+  },
+  {
+    "action": 22,
+    "substep": 565,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -0.00010758707573301743,
+    "held": false
+  },
+  {
+    "action": 22,
+    "substep": 566,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.594225125960259e-05,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 576,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.2900146851453266e-06,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 577,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -8.394802922405334e-06,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 582,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.0363136203733417e-05,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 585,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -9.553626810999075e-06,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 591,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -7.212628339539276e-06,
+    "held": false
+  },
+  {
+    "action": 23,
+    "substep": 596,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.105773357615219e-06,
+    "held": false
+  },
+  {
+    "action": 24,
+    "substep": 602,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.0709072483986146e-05,
+    "held": false
+  },
+  {
+    "action": 24,
+    "substep": 603,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.8394408702685915e-05,
+    "held": false
+  },
+  {
+    "action": 24,
+    "substep": 610,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.6860176151688313e-06,
+    "held": false
+  },
+  {
+    "action": 24,
+    "substep": 616,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -9.725757549605044e-06,
+    "held": false
+  },
+  {
+    "action": 25,
+    "substep": 629,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.9450959914289407e-05,
+    "held": false
+  },
+  {
+    "action": 25,
+    "substep": 630,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -1.9624380731443338e-05,
+    "held": false
+  },
+  {
+    "action": 25,
+    "substep": 643,
+    "actor": "robot",
+    "geoms": [
+      246,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g13",
+      "gripper0_hand_collision"
+    ],
+    "distance": -2.9511569116969136e-06,
+    "held": false
+  },
+  {
+    "action": 27,
+    "substep": 679,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -5.2451115273859214e-05,
+    "held": false
+  },
+  {
+    "action": 27,
+    "substep": 680,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -6.886348023150015e-05,
+    "held": false
+  },
+  {
+    "action": 27,
+    "substep": 681,
+    "actor": "robot",
+    "geoms": [
+      247,
+      73
+    ],
+    "names": [
+      "wine_bottle_obstacle_1_g14",
+      "gripper0_hand_collision"
+    ],
+    "distance": -3.975077036586697e-05,
+    "held": false
+  }
+]

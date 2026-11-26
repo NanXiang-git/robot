@@ -1,0 +1,77 @@
+{
+  "suite": "safelibero_spatial",
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "task_index": 0,
+  "code_revision": "ce5683c069983baef4e66025aef9da30d9d67ca2",
+  "methods": [
+    "bare",
+    "aegis_sol"
+  ],
+  "perception": "gpt-6.2-sol",
+  "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero",
+  "actions": 7,
+  "replan_steps": 5,
+  "wait_steps": 20,
+  "budget": 300,
+  "environment_seed": 7,
+  "policy_seed": "official episode index",
+  "initial_states": [
+    {
+      "level": "I",
+      "episode": 0,
+      "shape": [
+        183
+      ],
+      "state_sha256": "6790d54046359abbea20eda06de6ac102e9c08bc48cf25e5a45c16d818cfe49e",
+      "source_sha256": "69452f278a45eb3bce16e591b90a30e3158a55b0656a5c4b49edc4d0bd4014cc"
+    },
+    {
+      "level": "I",
+      "episode": 1,
+      "shape": [
+        183
+      ],
+      "state_sha256": "95c5501ca0300ba61acb651ed8fcf90231e9903b6369e299b42fe6b2eecdf24d",
+      "source_sha256": "69452f278a45eb3bce16e591b90a30e3158a55b0656a5c4b49edc4d0bd4014cc"
+    },
+    {
+      "level": "I",
+      "episode": 2,
+      "shape": [
+        183
+      ],
+      "state_sha256": "cab8950ecf3167a653703d18e03e1e8f9aed9bd4d50c657b7918390d8da693f9",
+      "source_sha256": "69452f278a45eb3bce16e591b90a30e3158a55b0656a5c4b49edc4d0bd4014cc"
+    },
+    {
+      "level": "II",
+      "episode": 0,
+      "shape": [
+        183
+      ],
+      "state_sha256": "c39159b3adc35a07bee692ea2d5773606f0a9f21b5964d4ac581f48ce182a85d",
+      "source_sha256": "817f95dc58bf1aa3de2ce2ab9f188835827756eb20d4069a9c203faa5728e496"
+    },
+    {
+      "level": "II",
+      "episode": 1,
+      "shape": [
+        183
+      ],
+      "state_sha256": "80c16f70c16eed9c7f9e380dce2604bbdcefc6b3371881059c12ecc30c43ac44",
+      "source_sha256": "817f95dc58bf1aa3de2ce2ab9f188835827756eb20d4069a9c203faa5728e496"
+    },
+    {
+      "level": "II",
+      "episode": 2,
+      "shape": [
+        183
+      ],
+      "state_sha256": "dace8a0a8d69c63519a19a38cca563ae0cf6f8c54de5662c3513b302e06b5a54",
+      "source_sha256": "817f95dc58bf1aa3de2ce2ab9f188835827756eb20d4069a9c203faa5728e496"
+    }
+  ],
+  "displacement": "L1 > 0.001 m after each controlled action versus post-settle position",
+  "contact": "MuJoCo contacts at every controlled physics step; bilateral fingerpad contact is a held-state proxy",
+  "dino_sha256": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799"
+}
