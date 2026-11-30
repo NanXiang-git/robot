@@ -6,3 +6,5 @@
 
 下载仓库后可打开 dashboard/index.html，保留相对目录即可回放视频。
 
+
+- [A2World 回交后三条路线的预测与真值](https://nanxiang-git.github.io/robot/dashboard/a2world-handoff/)

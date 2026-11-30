@@ -1,0 +1,38 @@
+[
+  {
+    "file": "I/0/route-00/1/episode.h5",
+    "controls": 80,
+    "neutral_tail_padding": 0,
+    "safe": false,
+    "mae_uint8": [
+      8.829100608825684,
+      22.49805450439453
+    ],
+    "predicted_score": 0.05291235949094078,
+    "real_score": 0.006317876582667771
+  },
+  {
+    "file": "I/0/route-01/1/episode.h5",
+    "controls": 70,
+    "neutral_tail_padding": 10,
+    "safe": false,
+    "mae_uint8": [
+      7.789233207702637,
+      13.912507057189941
+    ],
+    "predicted_score": 0.22720695472012004,
+    "real_score": 0.0013549473472497047
+  },
+  {
+    "file": "I/0/route-02/1/episode.h5",
+    "controls": 71,
+    "neutral_tail_padding": 9,
+    "safe": true,
+    "mae_uint8": [
+      6.8412981033325195,
+      13.094114303588867
+    ],
+    "predicted_score": 0.7766462414408019,
+    "real_score": 0.08503354577725988
+  }
+]
