@@ -1,0 +1,57 @@
+{
+  "A": {
+    "route": "route-02",
+    "bridge": 30,
+    "endpoint_error": 5.705800304456332e-09,
+    "steps": 140,
+    "success": true,
+    "robot": false,
+    "payload": false,
+    "first_contact": null,
+    "queries": 22
+  },
+  "B": {
+    "route": "route-01",
+    "bridge": 29,
+    "endpoint_error": 1.7785489969668333e-08,
+    "steps": 142,
+    "success": true,
+    "robot": true,
+    "payload": false,
+    "first_contact": 54,
+    "queries": 23
+  },
+  "C": {
+    "route": "route-00",
+    "bridge": 13,
+    "endpoint_error": 2.1588950627204895e-09,
+    "steps": 136,
+    "success": true,
+    "robot": true,
+    "payload": false,
+    "first_contact": 31,
+    "queries": 25
+  },
+  "D": {
+    "route": "route-06",
+    "bridge": 20,
+    "endpoint_error": 5.962206728327146e-09,
+    "steps": 92,
+    "success": true,
+    "robot": false,
+    "payload": false,
+    "first_contact": null,
+    "queries": 15
+  },
+  "E": {
+    "route": "route-03",
+    "bridge": 25,
+    "endpoint_error": 1.0494309865549667e-08,
+    "steps": 102,
+    "success": true,
+    "robot": false,
+    "payload": false,
+    "first_contact": null,
+    "queries": 16
+  }
+}

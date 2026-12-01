@@ -1,0 +1,37 @@
+{
+  "A": {
+    "success": false,
+    "robot": true,
+    "payload": false,
+    "steps": 200,
+    "first_contact": 189
+  },
+  "B": {
+    "success": false,
+    "robot": true,
+    "payload": false,
+    "steps": 200,
+    "first_contact": 52
+  },
+  "C": {
+    "success": false,
+    "robot": true,
+    "payload": false,
+    "steps": 200,
+    "first_contact": 32
+  },
+  "D": {
+    "success": false,
+    "robot": true,
+    "payload": false,
+    "steps": 200,
+    "first_contact": 46
+  },
+  "E": {
+    "success": false,
+    "robot": true,
+    "payload": false,
+    "steps": 200,
+    "first_contact": 67
+  }
+}
