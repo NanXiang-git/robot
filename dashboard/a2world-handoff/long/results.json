@@ -1,0 +1,554 @@
+[
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 24,
+    "branch": "native",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        10.443394978841146,
+        20.85876973470052
+      ],
+      "4.0": [
+        18.50342305501302,
+        40.798380533854164
+      ],
+      "8.0": [
+        22.489298502604168,
+        42.00270080566406
+      ],
+      "10.0": [
+        20.318888346354168,
+        28.65637715657552
+      ],
+      "12.0": [
+        21.002059936523438,
+        26.977981567382812
+      ],
+      "15.0": [
+        22.866485595703125,
+        39.629435221354164
+      ]
+    },
+    "video": "case-00.mp4",
+    "duration": 15.0,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 24,
+    "branch": "clear",
+    "controls": 164,
+    "task_success": true,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        2.6234537760416665,
+        15.797007242838541
+      ],
+      "4.0": [
+        13.714513142903646,
+        19.677357991536457
+      ],
+      "8.0": [
+        17.189122517903645,
+        19.54461669921875
+      ]
+    },
+    "video": "case-01.mp4",
+    "duration": 8.2,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 24,
+    "branch": "boundary",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        4.034993489583333,
+        16.559173583984375
+      ],
+      "4.0": [
+        13.657989501953125,
+        29.168345133463543
+      ],
+      "8.0": [
+        15.265558878580729,
+        22.55328877766927
+      ],
+      "10.0": [
+        16.127853393554688,
+        36.784027099609375
+      ],
+      "12.0": [
+        15.365590413411459,
+        54.5751698811849
+      ],
+      "15.0": [
+        18.437850952148438,
+        47.260701497395836
+      ]
+    },
+    "video": "case-02.mp4",
+    "duration": 15.0,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "red_coffee_mug_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 43,
+    "branch": "native",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        12.915949503580729,
+        29.287445068359375
+      ],
+      "4.0": [
+        22.140538533528645,
+        34.50414021809896
+      ],
+      "8.0": [
+        23.52337137858073,
+        32.3495839436849
+      ],
+      "10.0": [
+        24.916880289713543,
+        30.65802001953125
+      ],
+      "12.0": [
+        27.705952962239582,
+        35.826263427734375
+      ],
+      "15.0": [
+        29.463027954101562,
+        38.113240559895836
+      ]
+    },
+    "video": "case-03.mp4",
+    "duration": 15.0,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "red_coffee_mug_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 43,
+    "branch": "clear",
+    "controls": 214,
+    "task_success": true,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        3.929509480794271,
+        21.705062866210938
+      ],
+      "4.0": [
+        12.970479329427084,
+        38.1146494547526
+      ],
+      "8.0": [
+        13.965662638346354,
+        27.162801106770832
+      ],
+      "10.0": [
+        18.077367146809895,
+        37.19465637207031
+      ]
+    },
+    "video": "case-04.mp4",
+    "duration": 10.7,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "red_coffee_mug_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 43,
+    "branch": "boundary",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        6.1280517578125,
+        27.973470052083332
+      ],
+      "4.0": [
+        17.298004150390625,
+        28.099772135416668
+      ],
+      "8.0": [
+        14.3900146484375,
+        31.92603047688802
+      ],
+      "10.0": [
+        16.672225952148438,
+        26.283248901367188
+      ],
+      "12.0": [
+        18.208847045898438,
+        19.740549723307293
+      ],
+      "15.0": [
+        18.06139628092448,
+        17.671737670898438
+      ]
+    },
+    "video": "case-05.mp4",
+    "duration": 15.0,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "yellow_book_obstacle_1",
+    "layout": 2,
+    "level": "I",
+    "episode": 5,
+    "branch": "native",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        7.840128580729167,
+        15.630905151367188
+      ],
+      "4.0": [
+        12.252527872721354,
+        42.536661783854164
+      ],
+      "8.0": [
+        21.403472900390625,
+        42.497894287109375
+      ],
+      "10.0": [
+        22.89361063639323,
+        24.572774251302082
+      ],
+      "12.0": [
+        20.538314819335938,
+        30.16339111328125
+      ],
+      "15.0": [
+        19.925765991210938,
+        35.09113057454427
+      ]
+    },
+    "video": "case-06.mp4",
+    "duration": 15.0,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "yellow_book_obstacle_1",
+    "layout": 2,
+    "level": "I",
+    "episode": 5,
+    "branch": "clear",
+    "controls": 166,
+    "task_success": true,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        2.5618082682291665,
+        13.75634765625
+      ],
+      "4.0": [
+        10.397415161132812,
+        35.51949564615885
+      ],
+      "8.0": [
+        16.87548828125,
+        38.82337951660156
+      ]
+    },
+    "video": "case-07.mp4",
+    "duration": 8.3,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "obstacle": "yellow_book_obstacle_1",
+    "layout": 2,
+    "level": "I",
+    "episode": 5,
+    "branch": "boundary",
+    "controls": 150,
+    "task_success": true,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        4.981058756510417,
+        12.774576822916666
+      ],
+      "4.0": [
+        13.876958211263021,
+        42.57701619466146
+      ]
+    },
+    "video": "case-08.mp4",
+    "duration": 7.5,
+    "suite": "spatial"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "wine_bottle_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 15,
+    "branch": "native",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        7.088918050130208,
+        23.998270670572918
+      ],
+      "4.0": [
+        9.526311238606771,
+        23.775009155273438
+      ],
+      "8.0": [
+        16.279530843098957,
+        28.89055887858073
+      ],
+      "10.0": [
+        16.11950174967448,
+        38.14859517415365
+      ],
+      "12.0": [
+        17.421035766601562,
+        39.401021321614586
+      ],
+      "15.0": [
+        19.98272705078125,
+        43.019388834635414
+      ]
+    },
+    "video": "case-09.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "wine_bottle_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 15,
+    "branch": "clear",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        4.3415476481119795,
+        21.247334798177082
+      ],
+      "4.0": [
+        10.253977457682291,
+        18.209381103515625
+      ],
+      "8.0": [
+        19.904749552408855,
+        32.1131591796875
+      ],
+      "10.0": [
+        20.632766723632812,
+        36.33485412597656
+      ],
+      "12.0": [
+        22.53003438313802,
+        41.91181437174479
+      ],
+      "15.0": [
+        25.6187744140625,
+        46.28844197591146
+      ]
+    },
+    "video": "case-10.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "wine_bottle_obstacle_1",
+    "layout": 0,
+    "level": "I",
+    "episode": 15,
+    "branch": "boundary",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        3.6941630045572915,
+        13.352320353190104
+      ],
+      "4.0": [
+        9.935897827148438,
+        13.274017333984375
+      ],
+      "8.0": [
+        12.187856038411459,
+        22.102696736653645
+      ],
+      "10.0": [
+        13.363362630208334,
+        26.107035319010418
+      ],
+      "12.0": [
+        15.903915405273438,
+        26.90374247233073
+      ],
+      "15.0": [
+        20.56048583984375,
+        28.32244364420573
+      ]
+    },
+    "video": "case-11.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 16,
+    "branch": "native",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        4.9891713460286455,
+        12.680877685546875
+      ],
+      "4.0": [
+        10.118448893229166,
+        36.13811238606771
+      ],
+      "8.0": [
+        15.588897705078125,
+        40.493021647135414
+      ],
+      "10.0": [
+        17.065338134765625,
+        39.87300109863281
+      ],
+      "12.0": [
+        18.040608723958332,
+        40.00641886393229
+      ],
+      "15.0": [
+        19.178741455078125,
+        43.754252115885414
+      ]
+    },
+    "video": "case-12.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 16,
+    "branch": "clear",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        5.2561899820963545,
+        21.651529947916668
+      ],
+      "4.0": [
+        15.175898234049479,
+        20.295745849609375
+      ],
+      "8.0": [
+        15.826410929361979,
+        51.96031188964844
+      ],
+      "10.0": [
+        16.222997029622395,
+        60.849385579427086
+      ],
+      "12.0": [
+        15.405039469401041,
+        55.09894816080729
+      ],
+      "15.0": [
+        15.057444254557291,
+        59.25532023111979
+      ]
+    },
+    "video": "case-13.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  },
+  {
+    "task": "pick up the orange juice and place it in the basket",
+    "obstacle": "moka_pot_obstacle_1",
+    "layout": 1,
+    "level": "II",
+    "episode": 16,
+    "branch": "boundary",
+    "controls": 300,
+    "task_success": false,
+    "contact_free_success": false,
+    "mae_at_seconds": {
+      "1.0": [
+        5.2430063883463545,
+        27.93835957845052
+      ],
+      "4.0": [
+        10.563059488932291,
+        29.28363037109375
+      ],
+      "8.0": [
+        14.387339274088541,
+        46.37877400716146
+      ],
+      "10.0": [
+        16.085316975911457,
+        45.48331197102865
+      ],
+      "12.0": [
+        19.466888427734375,
+        49.17794291178385
+      ],
+      "15.0": [
+        18.148142496744793,
+        40.37823486328125
+      ]
+    },
+    "video": "case-14.mp4",
+    "duration": 15.0,
+    "suite": "object"
+  }
+]
