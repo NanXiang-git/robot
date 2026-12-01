@@ -1,0 +1,10 @@
+{
+  "libero": {
+    "motion": 0.9419190328181004,
+    "action_change_mae": 2.7246536678738065
+  },
+  "official": {
+    "motion": 0.8871766230538755,
+    "action_change_mae": 2.2194476657443576
+  }
+}
