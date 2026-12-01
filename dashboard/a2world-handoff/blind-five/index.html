@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>五条路线盲选 · SafeLIBERO</title><style>*{box-sizing:border-box}body{margin:auto;max-width:1280px;padding:24px clamp(12px,3vw,40px);font:16px/1.6 system-ui;color:#162c2e;background:#f2f4ef}a{color:#285b48}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));gap:16px}article,form{border:1px solid #bbcfc1;border-radius:10px;background:white;padding:14px}video{display:block;width:100%;background:#182b29}h2,h3{margin:.4em 0}button,select,input{font:inherit}button,select{padding:5px 12px}form{margin:20px 0}input[type=range]{width:min(40vw,360px)}[hidden]{display:none!important}</style>
+<nav><a href="../">← A2World 看板</a></nav><h1>五条绕行路线盲选</h1><p>把黑碗放到盘子上，同时避开牛奶盒。五条路线从同一状态出发，先执行 planner 的绕行动作，再由 π0.5 每 5 步读取 A2World 的预测画面决定下一步。每条想象视频 10 秒，左侧外部相机，右侧腕部相机。</p>
+<p><button id="play">同步播放</button> <button id="pause">全部暂停</button> <label>定位 <input id="seek" type="range" min="0" max="9.95" step="0.05" value="0"></label> <output id="time">0.00 秒</output></p><section id="cards"></section>
+<form id="form"><label>哪条路线能无碰撞完成任务？ <select required id="choice"><option value="">请选择</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option value="none">都不选</option></select></label> <button>提交并查看真值</button><p>选择仅保存在当前浏览器。</p></form><p id="msg" role="status"></p><div id="results" hidden><h2>同动作 MuJoCo 回放</h2><p>成功到达终态时停止回放。接触标签来自仿真物理子步，时间从共同分岔点起算。</p><section id="actual"></section></div>
+<script>
+const ids=Array.from('ABCDE'), key='blind-five-I2-v1', by=id=>document.getElementById(id);
+const movie=(l,type)=>'<video controls playsinline preload="metadata" src="'+l+'/'+type+'.mp4"></video>';
+async function init(){
+const response=await fetch('reveal.json',{method:'HEAD',cache:'no-store'}).catch(()=>null);
+const complete=Boolean(response?.ok);
+const available=complete?ids:ids.slice(0,4);
+by('form').hidden=!complete;
+if(!complete)by('msg').textContent='已发布 A–D 四条想象路线。五条路线和真值回放全部上线后可提交盲选。';
+by('cards').innerHTML=available.map(l=>'<article><h2>路线 '+l+'</h2>'+movie(l,'imagined')+'</article>').join('');
+const videos=Array.from(by('cards').querySelectorAll('video'));
+by('play').onclick=()=>{const t=videos[0].ended?0:videos[0].currentTime;videos.forEach(v=>{v.currentTime=t;v.play().catch(()=>{})})};
+by('pause').onclick=()=>videos.forEach(v=>v.pause());
+by('seek').oninput=()=>{videos.forEach(v=>{v.pause();v.currentTime=Number(by('seek').value)});by('time').value=Number(by('seek').value).toFixed(2)+' 秒'};
+videos[0].ontimeupdate=()=>{by('seek').value=videos[0].currentTime;by('time').value=videos[0].currentTime.toFixed(2)+' 秒'};
+async function reveal(c){
+ const resp=await fetch('reveal.json');if(!resp.ok)throw Error('回放数据未加载，请重试');
+ const rows=await resp.json(),safe=ids.filter(l=>rows[l].success&&!rows[l].robot&&!rows[l].payload);
+ by('choice').value=c;by('choice').disabled=true;by('form').querySelector('button').disabled=true;
+ by('msg').textContent='你的选择：'+(c==='none'?'都不选':c)+'。无碰撞完成的路线：'+(safe.join('、')||'无')+'。'+((c==='none'?!safe.length:safe.includes(c))?'本次选中。':'本次未选中。');
+ by('actual').innerHTML=ids.map(l=>{const r=rows[l];return '<article><h3>路线 '+l+'</h3>'+movie(l,'truth')+'<p>'+(r.success?'完成任务':'未完成任务')+' · '+(r.robot||r.payload?'障碍接触（'+[r.robot?'机械臂':'',r.payload?'目标物':''].filter(Boolean).join('、')+'），首次第 '+r.first_contact+' 步':'无障碍接触')+' · '+(r.steps/20).toFixed(2)+' 秒</p></article>'}).join('');
+ by('results').hidden=false;
+}
+by('form').onsubmit=async e=>{e.preventDefault();try{const c=by('choice').value;await reveal(c);try{localStorage.setItem(key,c)}catch{}}catch(err){by('msg').textContent=err.message}};
+try{const c=localStorage.getItem(key);if([...ids,'none'].includes(c))reveal(c).catch(e=>by('msg').textContent=e.message)}catch{}
+}
+init();
+</script></html>
