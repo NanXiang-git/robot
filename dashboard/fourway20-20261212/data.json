@@ -318,26 +318,164 @@
       "rejected": {},
       "prefix": 15,
       "modified": 0
+    },
+    "s4-t1-i30": {
+      "pi05": {
+        "clean": 0,
+        "success": 1,
+        "contact": 1,
+        "steps": 117
+      },
+      "aegis": {
+        "clean": 0,
+        "success": 0,
+        "contact": 1,
+        "steps": 200
+      },
+      "random": {
+        "clean": 0.6,
+        "success": 0.6,
+        "contact": 0.4,
+        "steps": 140.2
+      },
+      "astra": {
+        "clean": 1,
+        "success": 1,
+        "contact": 0,
+        "steps": 96
+      },
+      "scores": {
+        "rrt_left": 0.56,
+        "rrt_right": 0.65,
+        "rrt_high": 0.68,
+        "rrt_short": 0.72,
+        "rrt_wide": 0.64
+      },
+      "winner": "rrt_short",
+      "branches": {
+        "rrt_left": {
+          "clean": 1,
+          "success": 1,
+          "contact": 0,
+          "steps": 108
+        },
+        "rrt_right": {
+          "clean": 0,
+          "success": 0,
+          "contact": 1,
+          "steps": 195
+        },
+        "rrt_high": {
+          "clean": 1,
+          "success": 1,
+          "contact": 0,
+          "steps": 107
+        },
+        "rrt_short": {
+          "clean": 1,
+          "success": 1,
+          "contact": 0,
+          "steps": 96
+        },
+        "rrt_wide": {
+          "clean": 0,
+          "success": 0,
+          "contact": 1,
+          "steps": 195
+        }
+      },
+      "rejected": {},
+      "prefix": 5,
+      "modified": 102
+    },
+    "s4-t1-i35": {
+      "pi05": {
+        "clean": 0,
+        "success": 0,
+        "contact": 1,
+        "steps": 200
+      },
+      "aegis": {
+        "clean": 1,
+        "success": 1,
+        "contact": 0,
+        "steps": 141
+      },
+      "random": {
+        "clean": 0.4,
+        "success": 1.0,
+        "contact": 0.6,
+        "steps": 99.2
+      },
+      "astra": {
+        "clean": 0,
+        "success": 1,
+        "contact": 1,
+        "steps": 93
+      },
+      "scores": {
+        "rrt_left": 0.68,
+        "rrt_right": 0.78,
+        "rrt_high": 0.75,
+        "rrt_short": 0.46,
+        "rrt_wide": 0.66
+      },
+      "winner": "rrt_right",
+      "branches": {
+        "rrt_left": {
+          "clean": 1,
+          "success": 1,
+          "contact": 0,
+          "steps": 105
+        },
+        "rrt_right": {
+          "clean": 0,
+          "success": 1,
+          "contact": 1,
+          "steps": 93
+        },
+        "rrt_high": {
+          "clean": 1,
+          "success": 1,
+          "contact": 0,
+          "steps": 106
+        },
+        "rrt_short": {
+          "clean": 0,
+          "success": 1,
+          "contact": 1,
+          "steps": 92
+        },
+        "rrt_wide": {
+          "clean": 0,
+          "success": 1,
+          "contact": 1,
+          "steps": 100
+        }
+      },
+      "rejected": {},
+      "prefix": 10,
+      "modified": 55
     }
   },
   "summary": {
     "\u5168\u90e8": {
-      "n": 4,
+      "n": 6,
       "metrics": {
         "pi05": {
-          "clean": 0.5,
+          "clean": 0.3333333333333333,
           "success": 0.5,
-          "contact": 0.5
+          "contact": 0.6666666666666666
         },
         "aegis": {
-          "clean": 0.75,
-          "success": 0.75,
-          "contact": 0.25
+          "clean": 0.6666666666666666,
+          "success": 0.6666666666666666,
+          "contact": 0.3333333333333333
         },
         "random": {
-          "clean": 0.44999999999999996,
-          "success": 0.95,
-          "contact": 0.5499999999999999
+          "clean": 0.4666666666666666,
+          "success": 0.8999999999999999,
+          "contact": 0.5333333333333333
         },
         "astra": {
           "clean": 0.5,
@@ -345,29 +483,29 @@
           "contact": 0.5
         }
       },
-      "difference": 0.04999999999999999,
+      "difference": 0.033333333333333326,
       "ci": [
-        -0.4,
-        0.44999999999999996
+        -0.3,
+        0.36666666666666664
       ]
     },
     "\u5386\u53f2": {
-      "n": 4,
+      "n": 6,
       "metrics": {
         "pi05": {
-          "clean": 0.5,
+          "clean": 0.3333333333333333,
           "success": 0.5,
-          "contact": 0.5
+          "contact": 0.6666666666666666
         },
         "aegis": {
-          "clean": 0.75,
-          "success": 0.75,
-          "contact": 0.25
+          "clean": 0.6666666666666666,
+          "success": 0.6666666666666666,
+          "contact": 0.3333333333333333
         },
         "random": {
-          "clean": 0.44999999999999996,
-          "success": 0.95,
-          "contact": 0.5499999999999999
+          "clean": 0.4666666666666666,
+          "success": 0.8999999999999999,
+          "contact": 0.5333333333333333
         },
         "astra": {
           "clean": 0.5,
@@ -375,10 +513,10 @@
           "contact": 0.5
         }
       },
-      "difference": 0.04999999999999999,
+      "difference": 0.033333333333333326,
       "ci": [
-        -0.4,
-        0.44999999999999996
+        -0.3,
+        0.36666666666666664
       ]
     }
   },
