@@ -1,0 +1,47 @@
+{
+  "protocol": {
+    "history": [
+      "s4-t0-i12",
+      "s4-t0-i16",
+      "s4-t0-i19",
+      "s4-t0-i26",
+      "s4-t1-i30",
+      "s4-t1-i35",
+      "s4-t1-i37",
+      "s4-t2-i22",
+      "s4-t2-i39",
+      "s4-t2-i46"
+    ],
+    "new": [
+      "s4-t0-i27",
+      "s4-t0-i35",
+      "s4-t0-i38",
+      "s4-t1-i22",
+      "s4-t1-i11",
+      "s4-t1-i34",
+      "s4-t2-i35",
+      "s4-t2-i48",
+      "s4-t2-i17",
+      "s4-t2-i34"
+    ],
+    "selection": "blocked by task and layout, minimum SHA256(fourway20-v1/ID), prior locked test partition",
+    "policy": "pi05_libero",
+    "world": "v3@1536",
+    "proposals": [
+      "rrt_left",
+      "rrt_right",
+      "rrt_high",
+      "rrt_short",
+      "rrt_wide"
+    ],
+    "horizon": 200,
+    "rate_hz": 20,
+    "fallback": "pi05",
+    "aegis": "reference Cartesian ellipsoid CBF with known enclosing obstacle ellipsoid",
+    "safety": "no simulated robot or payload contact with designated obstacle and task completed",
+    "random": "per-root uniform expectation",
+    "astra": "gpt-6.2-astra SDK, original seven-time board, highest p_safe_success, lexical tie-break"
+  },
+  "paired": {},
+  "summary": {}
+}
