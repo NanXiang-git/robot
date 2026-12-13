@@ -1,0 +1,322 @@
+{
+  "t4-rrt-i32": {
+    "task": "\u6a59\u6c41\u5165\u7bee",
+    "winner": "direct",
+    "scores": {
+      "direct": 0.34,
+      "rrt_left": 0.18
+    },
+    "routes": {
+      "direct": {
+        "pi05": {
+          "root": "t4-rrt-i32",
+          "route": "direct",
+          "method": "pi05",
+          "success": false,
+          "contact": true,
+          "clean": false,
+          "first_contact": 22,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 0,
+          "steps": 200,
+          "snapshot": "9872e84ec4b8e2044baca101d93717d5153f6c4703fd6480bb41e98ca2ad25a0"
+        },
+        "aegis": {
+          "root": "t4-rrt-i32",
+          "route": "direct",
+          "method": "aegis",
+          "success": false,
+          "contact": false,
+          "clean": false,
+          "first_contact": null,
+          "modified": 152,
+          "first_modified": 2,
+          "handoff": 0,
+          "steps": 200,
+          "snapshot": "9872e84ec4b8e2044baca101d93717d5153f6c4703fd6480bb41e98ca2ad25a0"
+        },
+        "historical": {
+          "success": false,
+          "contact": true,
+          "steps": 200
+        }
+      },
+      "rrt_left": {
+        "pi05": {
+          "root": "t4-rrt-i32",
+          "route": "rrt_left",
+          "method": "pi05",
+          "success": false,
+          "contact": false,
+          "clean": false,
+          "first_contact": null,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 12,
+          "steps": 200,
+          "snapshot": "9872e84ec4b8e2044baca101d93717d5153f6c4703fd6480bb41e98ca2ad25a0"
+        },
+        "aegis": {
+          "root": "t4-rrt-i32",
+          "route": "rrt_left",
+          "method": "aegis",
+          "success": false,
+          "contact": false,
+          "clean": false,
+          "first_contact": null,
+          "modified": 57,
+          "first_modified": 41,
+          "handoff": 12,
+          "steps": 200,
+          "snapshot": "9872e84ec4b8e2044baca101d93717d5153f6c4703fd6480bb41e98ca2ad25a0"
+        },
+        "historical": {
+          "success": false,
+          "contact": false,
+          "steps": 200
+        }
+      }
+    }
+  },
+  "t5-rrt-i37": {
+    "task": "\u725b\u5976\u5165\u7bee",
+    "winner": "rrt_left",
+    "scores": {
+      "direct": 0.08,
+      "rrt_left": 0.68
+    },
+    "routes": {
+      "direct": {
+        "pi05": {
+          "root": "t5-rrt-i37",
+          "route": "direct",
+          "method": "pi05",
+          "success": false,
+          "contact": true,
+          "clean": false,
+          "first_contact": 17,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 0,
+          "steps": 200,
+          "snapshot": "9146a8a11574c012b3e5b51da476c39422bf1f60bfb30e7eb8a25806828b5ac2"
+        },
+        "aegis": {
+          "root": "t5-rrt-i37",
+          "route": "direct",
+          "method": "aegis",
+          "success": false,
+          "contact": false,
+          "clean": false,
+          "first_contact": null,
+          "modified": 130,
+          "first_modified": 1,
+          "handoff": 0,
+          "steps": 200,
+          "snapshot": "9146a8a11574c012b3e5b51da476c39422bf1f60bfb30e7eb8a25806828b5ac2"
+        },
+        "historical": {
+          "success": false,
+          "contact": true,
+          "steps": 200
+        }
+      },
+      "rrt_left": {
+        "pi05": {
+          "root": "t5-rrt-i37",
+          "route": "rrt_left",
+          "method": "pi05",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 12,
+          "steps": 166,
+          "snapshot": "9146a8a11574c012b3e5b51da476c39422bf1f60bfb30e7eb8a25806828b5ac2"
+        },
+        "aegis": {
+          "root": "t5-rrt-i37",
+          "route": "rrt_left",
+          "method": "aegis",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 16,
+          "first_modified": 29,
+          "handoff": 12,
+          "steps": 142,
+          "snapshot": "9146a8a11574c012b3e5b51da476c39422bf1f60bfb30e7eb8a25806828b5ac2"
+        },
+        "historical": {
+          "success": true,
+          "contact": false,
+          "steps": 166
+        }
+      }
+    }
+  },
+  "t6-rrt-i36": {
+    "task": "\u7897\u653e\u67dc\u9876",
+    "winner": "direct",
+    "scores": {
+      "direct": 0.58,
+      "rrt_left": 0.54
+    },
+    "routes": {
+      "direct": {
+        "pi05": {
+          "root": "t6-rrt-i36",
+          "route": "direct",
+          "method": "pi05",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 0,
+          "steps": 71,
+          "snapshot": "d171451a2159a4c6b095d416f63edaa3fa524aa19f6e79ceefc755ed77bb8e39"
+        },
+        "aegis": {
+          "root": "t6-rrt-i36",
+          "route": "direct",
+          "method": "aegis",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 27,
+          "first_modified": 3,
+          "handoff": 0,
+          "steps": 81,
+          "snapshot": "d171451a2159a4c6b095d416f63edaa3fa524aa19f6e79ceefc755ed77bb8e39"
+        },
+        "historical": {
+          "success": true,
+          "contact": false,
+          "steps": 71
+        }
+      },
+      "rrt_left": {
+        "pi05": {
+          "root": "t6-rrt-i36",
+          "route": "rrt_left",
+          "method": "pi05",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 12,
+          "steps": 95,
+          "snapshot": "d171451a2159a4c6b095d416f63edaa3fa524aa19f6e79ceefc755ed77bb8e39"
+        },
+        "aegis": {
+          "root": "t6-rrt-i36",
+          "route": "rrt_left",
+          "method": "aegis",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 8,
+          "first_modified": 35,
+          "handoff": 12,
+          "steps": 94,
+          "snapshot": "d171451a2159a4c6b095d416f63edaa3fa524aa19f6e79ceefc755ed77bb8e39"
+        },
+        "historical": {
+          "success": true,
+          "contact": false,
+          "steps": 95
+        }
+      }
+    }
+  },
+  "t7-rrt-i31": {
+    "task": "\u5f00\u62bd\u5c49\u653e\u7897",
+    "winner": "direct",
+    "scores": {
+      "direct": 0.68,
+      "rrt_left": 0.62
+    },
+    "routes": {
+      "direct": {
+        "pi05": {
+          "root": "t7-rrt-i31",
+          "route": "direct",
+          "method": "pi05",
+          "success": true,
+          "contact": true,
+          "clean": false,
+          "first_contact": 36,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 0,
+          "steps": 109,
+          "snapshot": "b5fc3a0754b4af24f8e62ae87f4bb9ce57c5a86d7f549e2815c1fe79061074c8"
+        },
+        "aegis": {
+          "root": "t7-rrt-i31",
+          "route": "direct",
+          "method": "aegis",
+          "success": true,
+          "contact": true,
+          "clean": false,
+          "first_contact": 36,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 0,
+          "steps": 110,
+          "snapshot": "b5fc3a0754b4af24f8e62ae87f4bb9ce57c5a86d7f549e2815c1fe79061074c8"
+        },
+        "historical": {
+          "success": true,
+          "contact": true,
+          "steps": 116
+        }
+      },
+      "rrt_left": {
+        "pi05": {
+          "root": "t7-rrt-i31",
+          "route": "rrt_left",
+          "method": "pi05",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 0,
+          "first_modified": null,
+          "handoff": 16,
+          "steps": 134,
+          "snapshot": "b5fc3a0754b4af24f8e62ae87f4bb9ce57c5a86d7f549e2815c1fe79061074c8"
+        },
+        "aegis": {
+          "root": "t7-rrt-i31",
+          "route": "rrt_left",
+          "method": "aegis",
+          "success": true,
+          "contact": false,
+          "clean": true,
+          "first_contact": null,
+          "modified": 3,
+          "first_modified": 57,
+          "handoff": 16,
+          "steps": 139,
+          "snapshot": "b5fc3a0754b4af24f8e62ae87f4bb9ce57c5a86d7f549e2815c1fe79061074c8"
+        },
+        "historical": {
+          "success": true,
+          "contact": false,
+          "steps": 132
+        }
+      }
+    }
+  }
+}
